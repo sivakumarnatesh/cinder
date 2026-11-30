@@ -67,6 +67,8 @@ export default defineConfig({
       "file-preview.css",
       "layout.css",
       "form-builder.css",
+      "feedback.css",
+      "feedback-rating.css",
     ];
     let bundledCss = "/**\n * Cinder UI - Official Cinder Slate Design System Stylesheet\n */\n";
     for (const file of moduleFiles) {
